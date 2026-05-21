@@ -1,5 +1,9 @@
 欢迎来到 nvimdots(handy) 中文维基！
 
+## 配置文档
+
+- [LSP 等工具的本地可执行文件](LocalExecutablesOfLsp)
+
 ## 个人配置快捷键 (用户级别 — `lua/user/keymap/`)
 
 > 这些快捷键优先级高于原仓库，定义在 `lua/user/keymap/` 的各个文件中。
